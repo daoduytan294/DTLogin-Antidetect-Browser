@@ -1,67 +1,75 @@
 {
-    "versions":  [
-                     {
-                         "version":  "3.0.9",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.9/DTLogin-3.0.9.zip",
-                         "sha256":  "7b308d2e88cbfea39dd9344dffdc183f0831ba47da5734aeedc86066d79b8138",
-                         "date":  "2026-11-11 11:48:41",
-                         "notes":  "3.0.9: Firefox Portable (145+) khôi phục cửa sổ trên Windows Virtual Desktop hiện tại; tách trạng thái trình duyệt khỏi tiến trình lưu Vault; làm mới trạng thái Profile nhanh và rõ ràng; cải thiện STT trên taskbar; cập nhật manifest và setup sau khi build."
-                     },
-                     {
-                         "version":  "3.0.8",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.8/DTLogin-3.0.8.zip",
-                         "sha256":  "46012447913b7aeffd7ce7cc628f454d85a60c4497f25ba7dd1214f164e033df",
-                         "date":  "2026-11-04 13:36:19",
-                         "notes":  "3.0.8: safe localized browser close confirmation, automatic Vault save, pencil edit buttons, safe deferred context-menu disposal, and guarded multi-tab prompt handling."
-                     },
-                     {
-                         "version":  "3.0.6",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.6/DTLogin-3.0.6.zip",
-                         "sha256":  "de8afe79890267a70f5bbeb953bd85b6a0c36e7693ab844ca5091a705bba3b6c",
-                         "date":  "2026-10-28 12:00:00",
-                         "notes":  "3.0.6: fix shared-browser taskbar STT/icon collisions, strict window identity, per-profile icon cache isolation, safe badge refresh and Windows release checks."
-                     },
-                     {
-                         "version":  "3.0.5",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.5/DTLogin-3.0.5.zip",
-                         "sha256":  "c08da8450a8c810ef3f57e5e530921c1e39c9bf6bb4c3f55a8189e0ef7e926fd",
-                         "date":  "2026-10-15 09:57:27",
-                         "notes":  "3.0.5: storage settings for Profiles/Runtime, safe Vault ZIP auto-cleanup (including old Runtime drives), clearer disk space checks, safer uninstall and crash recovery safeguards."
-                     },
-                     {
-                         "version":  "3.0.4",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.4/DTLogin-3.0.4.zip",
-                         "sha256":  "65d11940f407ec31593782cef5fffb3171432a9990d6191690fc17d7cb226bfa",
-                         "date":  "2026-10-07 10:22:36",
-                         "notes":  "3.0.4: giu extension rieng tung profile, fast close/logout, crash runtime recovery, session restore, cache cap, fix runaway RecoveryVault staging \u003e100GB."
-                     },
-                     {
-                         "version":  "3.0.3",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.3/DTLogin-3.0.3.zip",
-                         "sha256":  "25f6cf4a6d0fe6aba3bc28c40b36f2f02d3d054b907732377f24c07eb0ec6758",
-                         "date":  "2026-09-30 16:27:22",
-                         "notes":  "3.0.3: Secure Slim Vault, don temp cu an toan, giam cache profile, crash recovery giu login/history/session, login retry thich ung, toi uu do muot UI."
-                     },
-                     {
-                         "version":  "3.0.2",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.2/DTLogin-3.0.2.zip",
-                         "sha256":  "dd782b106d57bb0ee00060cbaf8876e019cf515c62589f7f6c7ec69d4b6dd210",
-                         "date":  "2026-09-28 16:00:00",
-                         "notes":  "3.0.2: tang toc login/mo profile, giam lag UI, chan browser DTLogin tu mo lai sau restart Windows, don startup cu an toan."
-                     },
-                     {
-                         "version":  "3.0.1",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.1/DTLogin-3.0.1.zip",
-                         "sha256":  "c7b7e76694d7b64c019e5fa5a970f58e1110f988cd2240aad370dba571dd04d0",
-                         "date":  "2026-09-26 12:00:00",
-                         "notes":  "DTLogin 3.0.1: fix luu mat khau, Firefox startup, tang toc profile, icon va do on dinh."
-                     },
-                     {
-                         "version":  "3.0.0",
-                         "url":  "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.0/DTLogin-3.0.0.zip",
-                         "sha256":  "1c067a421c90a68e3df503f93be16089508865354f5d45e2c03eea24871bf32c",
-                         "date":  "2026-08-20 00:00:00",
-                         "notes":  "Cap nhat DTLogin ban 3.0.0"
-                     }
-                 ]
+  "versions": [
+    {
+      "version": "3.1.0",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.1.0/DTLogin-3.1.0.zip",
+      "sha256": "9633a8a06c6778d8698ce0a28c89b6c5d67120bb734c4aa01b6f6c53fd7185c8",
+      "date": "2026-12-19 14:15:00",
+      "notes": "DTLogin 3.1.0 – Official Release PC & Mobile\n\n• Tích hợp PC Browser và Android Mobile; hỗ trợ Android Runtime, cấu hình tài nguyên và nơi lưu AVD.\n• Hỗ trợ nâng cấp từ 3.0.9, nhận diện và giữ dữ liệu Profile hiện có.\n• Cải tiến bảo mật Vault, mật khẩu, email và xác thực hai bước (2FA); chỉ xác minh mật khẩu Vault khi sử dụng.\n• Tối ưu quản lý tài khoản, bản quyền và thiết bị.\n• Bổ sung bộ lọc kiểu lưu Profile, tự động ẩn khi chỉ có một kiểu lưu.\n• Cải tiến biểu tượng Taskbar: PC Folder, PC Vault và Android Mobile.\n• Hỗ trợ App Store, APK, Aurora Store và truyền file hai chiều.\n• Hoàn thiện giao diện Light/Dark, quản lý nhóm, lịch sử mở/đóng và mật khẩu thao tác.\n• Cải tiến đồng bộ metadata Google Sheets và Web App xem thông tin PC/Mobile.\n• Tối ưu tốc độ, sửa lỗi và cải thiện độ ổn định.\n\nLưu ý: Sao lưu dữ liệu trước khi nâng cấp. Android Runtime chỉ cần thiết khi sử dụng Mobile.",
+      "signature": "YofT1h5o+EJ/ZjT7Ja1369/x3VaODFBfSZJdemwNdbA8WkY6Djtqsz9JneX9mvLBbG871drVoqDByEVbHma012MRcQ/Z/13/cBeUNM12e3ULZUNTTnuquzSojrrIiLbvTpVJVkmykRxX4CeAeweoy/07M4SIw/8fWeVLGMacb1lxGdgVAPcD5AG5o+cbnq35xe8Vl9DEjxZk3hnOY2GQ+J0Nv7mQEjZyPt2QcPYbBdhO2IM5+4vqIR1teJ6znwbCFPmVMdDwsJshlxcRDErkJ+x8pAtLcpzyLaxTxL1ycdjTqnOZMNYwiteXJuKQmztUbu/K4I0Aq+UFoRFE2bvwSPv0ngbjWJQeW7NBC7coVCnTjhwIRjKu6XUYE0V0ByuJGEuW0Bkz3IcTJBB6X0vkWgDfDIKy42txW8kZbsMIixrF+1tJoSI4fbdyt4PPQbEL1E6SiEfqKUGawX1EZ5X60A6WA6+KtamHtOGmIFPoMdtCPDkLVSRW9nU6C7BcA6nL"
+    },
+    {
+      "version": "3.0.9",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.9/DTLogin-3.0.9.zip",
+      "sha256": "7b308d2e88cbfea39dd9344dffdc183f0831ba47da5734aeedc86066d79b8138",
+      "date": "2026-11-11 11:48:41",
+      "notes": "3.0.9: Firefox Portable (145+) khôi phục cửa sổ trên Windows Virtual Desktop hiện tại; tách trạng thái trình duyệt khỏi tiến trình lưu Vault; làm mới trạng thái Profile nhanh và rõ ràng; cải thiện STT trên taskbar; cập nhật manifest và setup sau khi build."
+    },
+    {
+      "version": "3.0.8",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.8/DTLogin-3.0.8.zip",
+      "sha256": "46012447913b7aeffd7ce7cc628f454d85a60c4497f25ba7dd1214f164e033df",
+      "date": "2026-11-04 13:36:19",
+      "notes": "3.0.8: safe localized browser close confirmation, automatic Vault save, pencil edit buttons, safe deferred context-menu disposal, and guarded multi-tab prompt handling."
+    },
+    {
+      "version": "3.0.6",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.6/DTLogin-3.0.6.zip",
+      "sha256": "de8afe79890267a70f5bbeb953bd85b6a0c36e7693ab844ca5091a705bba3b6c",
+      "date": "2026-10-28 12:00:00",
+      "notes": "3.0.6: fix shared-browser taskbar STT/icon collisions, strict window identity, per-profile icon cache isolation, safe badge refresh and Windows release checks."
+    },
+    {
+      "version": "3.0.5",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.5/DTLogin-3.0.5.zip",
+      "sha256": "c08da8450a8c810ef3f57e5e530921c1e39c9bf6bb4c3f55a8189e0ef7e926fd",
+      "date": "2026-10-15 09:57:27",
+      "notes": "3.0.5: storage settings for Profiles/Runtime, safe Vault ZIP auto-cleanup (including old Runtime drives), clearer disk space checks, safer uninstall and crash recovery safeguards."
+    },
+    {
+      "version": "3.0.4",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.4/DTLogin-3.0.4.zip",
+      "sha256": "65d11940f407ec31593782cef5fffb3171432a9990d6191690fc17d7cb226bfa",
+      "date": "2026-10-07 10:22:36",
+      "notes": "3.0.4: giu extension rieng tung profile, fast close/logout, crash runtime recovery, session restore, cache cap, fix runaway RecoveryVault staging >100GB."
+    },
+    {
+      "version": "3.0.3",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.3/DTLogin-3.0.3.zip",
+      "sha256": "25f6cf4a6d0fe6aba3bc28c40b36f2f02d3d054b907732377f24c07eb0ec6758",
+      "date": "2026-09-30 16:27:22",
+      "notes": "3.0.3: Secure Slim Vault, don temp cu an toan, giam cache profile, crash recovery giu login/history/session, login retry thich ung, toi uu do muot UI."
+    },
+    {
+      "version": "3.0.2",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.2/DTLogin-3.0.2.zip",
+      "sha256": "dd782b106d57bb0ee00060cbaf8876e019cf515c62589f7f6c7ec69d4b6dd210",
+      "date": "2026-09-28 16:00:00",
+      "notes": "3.0.2: tang toc login/mo profile, giam lag UI, chan browser DTLogin tu mo lai sau restart Windows, don startup cu an toan."
+    },
+    {
+      "version": "3.0.1",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.1/DTLogin-3.0.1.zip",
+      "sha256": "c7b7e76694d7b64c019e5fa5a970f58e1110f988cd2240aad370dba571dd04d0",
+      "date": "2026-09-26 12:00:00",
+      "notes": "DTLogin 3.0.1: fix luu mat khau, Firefox startup, tang toc profile, icon va do on dinh."
+    },
+    {
+      "version": "3.0.0",
+      "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.0.0/DTLogin-3.0.0.zip",
+      "sha256": "1c067a421c90a68e3df503f93be16089508865354f5d45e2c03eea24871bf32c",
+      "date": "2026-08-20 00:00:00",
+      "notes": "Cap nhat DTLogin ban 3.0.0"
+    }
+  ]
 }
