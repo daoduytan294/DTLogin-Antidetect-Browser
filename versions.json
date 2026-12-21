@@ -3,10 +3,10 @@
     {
       "version": "3.1.0",
       "url": "https://github.com/daoduytan294/DTLogin-Antidetect-Browser/releases/download/v3.1.0/DTLogin-3.1.0.zip",
-      "sha256": "1321ddd215a31904be048f46a4eb1d43834168fe53e863b6299a00a5b0653535",
-      "date": "2026-12-19 16:47:45",
+      "sha256": "4469c82fa5142ebd5c487229d9cc2372a13995ac75c969ff7c95a149bc869dfa",
+      "date": "2026-12-21 09:50:33",
       "notes": "3.1.0: Official Release PC & Mobile\n\n• Tích hợp PC Browser và Android Mobile; hỗ trợ Android Runtime, cấu hình tài nguyên và nơi lưu AVD.\n• Hỗ trợ nâng cấp từ 3.0.9, nhận diện và giữ dữ liệu Profile hiện có.\n• Cải tiến bảo mật Vault, mật khẩu, email và xác thực hai bước (2FA); chỉ xác minh mật khẩu Vault khi sử dụng.\n• Tối ưu quản lý tài khoản, bản quyền và thiết bị.\n• Bổ sung bộ lọc kiểu lưu Profile, tự động ẩn khi chỉ có một kiểu lưu.\n• Cải tiến biểu tượng Taskbar: PC Folder, PC Vault và Android Mobile.\n• Hỗ trợ App Store, APK, Aurora Store và truyền file hai chiều.\n• Hoàn thiện giao diện Light/Dark, quản lý nhóm, lịch sử mở/đóng và mật khẩu thao tác.\n• Cải tiến đồng bộ metadata Google Sheets và Web App xem thông tin PC/Mobile.\n• Tối ưu cơ chế cập nhật chỉ chứa EXE: giảm đọc ghi ổ đĩa, sao lưu EXE và cải thiện xử lý file tạm cho các lần cập nhật tiếp theo.\n• Tối ưu tốc độ, sửa lỗi và cải thiện độ ổn định.\n\nLưu ý: Sao lưu dữ liệu trước khi nâng cấp. Android Runtime chỉ cần thiết khi sử dụng Mobile.\n• Giảm xác nhận trùng lặp khi nâng cấp kho dữ liệu hợp lệ; giữ kiểm tra quyền sở hữu và bảo vệ Vault.",
-      "signature": "MUCJgtASKGzU0vIdnYGvAmhqDDEzwMmgynkrXUeVcQEtdJISDRQOW/ZwZfxqvid89OmrED/kryrRT+cdol2UQD3fSTeX0yaewAfqVtSsY/Bz282hLzgUq69aMpslO1MWYGnfXkwBkwIx7KSJrAPHFwVHvAPiqvKwPb2E8D54Bw542RRNZmsA8nuylRctvWsP2kQVWPb3lwq8jPXa8HCQG6qE3JeLayJ6tZtFycW/Fi/YixzJpENmGGyn6H1686UguFjRA6uFgYn2jmnaeA2Z6tPXEMYa0mnC9092HNeNHtIgHnl6kIihsUNswX0k7ZmoH2VDdBKnReBf/KRBy419nepSShznI17EeFimRkG6Nb1ku0bm3KyJ8tBWo/BeHGZt2R8tNBlCWNy6GKnoBxXx+Niof3EJt/DTAyQe4UvD8m0FUesOytaxPKXysTHhSML/MHaeqDq+Jj4x7GhjRmdAAuzd7zjknhnoeTAV7IqzfWXSOtv4Xy+4wLZ86Xx6zl37"
+      "signature": "JPuigRZ4Siea46qiqivQR+wnTUKDAda+18yMQmYzdxAf4AuUUdPFzQW3AlYC1h345wYHZdh8sKIvtPo/O6/OcYlZk2wGmh6mxNzE5icyBcb03Z4EByBg1swF2VR+MssGnBkWF3lkunl0vvHCBcbk201pRgHGqH+LOUE1pP2vNGA60vt7s6dz/mHgpEynITb1wd9OeMdPZ04HZ8kHHt0s0wLxd75yfjJeWKxRw47ejYcs/649BLnAtwC/M5REhItA58N2HeeWgaACBZpqd1jMxUu/ODZTBBkFDqC4NhBAV1kDTcBv8nlFgZ37D8/NONrDPFN9mOD0DAllQnRrRHW1kLTnqGXvj6TRbzfk7EQqsZ00nXLTt8a5nwgWkpSzv386jexqt1VofR8utXb0m4YSlVTdWOjjCXBykPvCQOM7quZz+Ibx8f8gWZ4brmfILE171/R5snmgvtAWeL2+UJB0VGZAgN8m8Xvtint4HUWmH9sJ5OpZ9j64jfmVrIY2gnfU"
     },
     {
       "version": "3.0.9",
